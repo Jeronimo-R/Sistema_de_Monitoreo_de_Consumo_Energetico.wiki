@@ -2,7 +2,7 @@
 
 # Integrantes
 
-# Introducción
+# Introducción wiki
 
 Esta es la Wiki del proyecto "**Sistema de Monitoreo Energético**". Aquí se documentara el contexto, objetivos y posible solución para reducir el gasto energético en los hogares.
 
