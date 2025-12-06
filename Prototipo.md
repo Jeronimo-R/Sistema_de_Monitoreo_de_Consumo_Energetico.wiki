@@ -37,7 +37,22 @@ Boceto preliminar del circuito (se ve un relé, aunque finalmente no fue impleme
 
 ![cc89087a-2b43-4213-99e2-a1991b80f570](https://github.com/user-attachments/assets/ef144b27-8b4a-4aaa-932f-b0be21a8e640)
 
-## Desarrollo del prototipo
+## Diseño PCB
+
+* Esquema
+
+<img width="1153" height="953" alt="image" src="https://github.com/user-attachments/assets/e4e60077-c4f2-4815-aa0e-68c9ead9eaec" />
+
+* Placa
+
+<img width="446" height="770" alt="image" src="https://github.com/user-attachments/assets/ca3a7e3a-193c-4881-96ce-9d1bc78a2a1a" />
+
+* Vista 3D
+
+<img width="508" height="860" alt="image" src="https://github.com/user-attachments/assets/68b227f6-3872-4b7e-b641-025c51654f5c" />
+
+
+# Desarrollo del prototipo
 
 1. Primera conexión y prueba de hardware (usando un sensor genérico de corriente)
 
