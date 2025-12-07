@@ -1,6 +1,6 @@
 # Componentes a usar
 
-## Pzem004T-V3 100A: 
+## Pzem004T-V3 100A
 Modulo de medición de energía eléctrica, mide:
 * Voltaje (V)
 * Corriente (A)
@@ -13,7 +13,7 @@ Se conecta a la red AC para medir el voltaje y mediante una pinza para medir la 
 
 <img width="987" height="577" alt="image" src="https://github.com/user-attachments/assets/e917eb1e-b3bb-49a1-8756-57d5498919ee" />
 
-## Esp32 Dev board:
+## Esp32 Dev board
 Microcontrolador usado para leer sensores, controlar dispositivos y conexión wifi
 
 <img width="727" height="508" alt="ESP32-Pinout" src="https://github.com/user-attachments/assets/241c69a3-6faa-416d-8582-0b976a197fe7" />
