@@ -5,3 +5,5 @@
 
 
 ## Diagrama tecnologico
+
+# Impacto ambiental
