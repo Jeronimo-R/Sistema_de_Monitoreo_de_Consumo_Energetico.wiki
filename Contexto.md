@@ -17,3 +17,7 @@ Desarrollar un sistema domótico de monitoreo energético en tiempo real para la
 * Impresión y diseño de la PCB del circuito final.
 * Integración de hardware, para obtener datos exactos y confiables.
 * Validación, realizar pruebas y simulaciones para verificar el funcionamiento.
+
+# Alcance del proyecto
+
+# Cronograma
