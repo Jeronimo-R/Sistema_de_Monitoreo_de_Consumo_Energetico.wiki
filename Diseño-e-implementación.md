@@ -72,7 +72,7 @@ Boceto preliminar del circuito (se ve un relé, aunque finalmente no fue impleme
 
 ![Avance_3](https://github.com/user-attachments/assets/44d1b1c6-2f46-4d30-9d5f-3e6ed9f080ba)
 
-* (Menú del costo con la carga actual, se actualiza cada 3 seg y añade 30 min a la simulación, los costos se calculan teniendo en cuenta el kWh en Bogotá teniendo en cuenta los costos de cada estrato publicados por la empresa Enel Nov-2025)
+* (Menú del costo con la carga actual, se actualiza cada 3 seg y añade 30 min a la simulación, los costos se calculan teniendo en cuenta el kWh en Bogotá y los costos de cada estrato publicados por la empresa Enel Nov-2025)
 
 ![Avance_3 1](https://github.com/user-attachments/assets/d9d772ec-0a17-45e2-aa5b-d2c1efb2bbd5)
 
