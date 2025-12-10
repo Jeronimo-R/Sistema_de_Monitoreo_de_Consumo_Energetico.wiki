@@ -41,12 +41,20 @@ Boceto preliminar del circuito (se ve un relé, aunque finalmente no fue impleme
 
 * Esquema
 
-<img width="1153" height="953" alt="image" src="https://github.com/user-attachments/assets/e4e60077-c4f2-4815-aa0e-68c9ead9eaec" />
+<img width="1130" height="887" alt="image" src="https://github.com/user-attachments/assets/96255a5d-21c5-4730-837f-08c0f10eb85b" />
 
 * Placa
 
-<img width="446" height="770" alt="image" src="https://github.com/user-attachments/assets/ca3a7e3a-193c-4881-96ce-9d1bc78a2a1a" />
+<img width="970" height="777" alt="image" src="https://github.com/user-attachments/assets/0a60e3ce-7958-48c9-97e6-09463dd11d98" />
 
 * Vista 3D
 
+_Front_
+
 <img width="508" height="860" alt="image" src="https://github.com/user-attachments/assets/68b227f6-3872-4b7e-b641-025c51654f5c" />
+
+
+_Bottom_
+
+<img width="549" height="907" alt="image" src="https://github.com/user-attachments/assets/52586473-5f96-4100-b926-bc004b04b1b1" />
+
