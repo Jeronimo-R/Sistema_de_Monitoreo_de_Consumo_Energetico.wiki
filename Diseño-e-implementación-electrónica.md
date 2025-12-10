@@ -51,7 +51,7 @@ Boceto preliminar del circuito (se ve un relé, aunque finalmente no fue impleme
 
 _Front_
 
-<img width="508" height="860" alt="image" src="https://github.com/user-attachments/assets/68b227f6-3872-4b7e-b641-025c51654f5c" />
+<img width="563" height="902" alt="image" src="https://github.com/user-attachments/assets/47c46545-23ac-449c-b16d-363e5890e8fe" />
 
 
 _Bottom_
