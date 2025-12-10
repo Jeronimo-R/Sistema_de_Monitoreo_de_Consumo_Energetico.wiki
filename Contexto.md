@@ -20,4 +20,6 @@ Desarrollar un sistema domótico de monitoreo energético en tiempo real para la
 
 # Alcance del proyecto
 
+Este proyecto, se centra principalmente en su uso cotidiano en los hogares, enfocándose en el monitoreo individual de cada dispositivo. 
+
 # Cronograma
